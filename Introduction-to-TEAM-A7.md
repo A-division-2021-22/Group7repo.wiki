@@ -1,6 +1,6 @@
 
 
- ## Our Mentor : Professor Anirudha Potar
+ ## Our Mentor : Professor Anirudha Potdar
 
 
 |Serial No.|Name of the member|Photo|Branch|Address|Interests/Hobbies|
